@@ -1,0 +1,6 @@
+spring:
+  port: 0
+
+spring:
+  application:
+    name: payment-service
